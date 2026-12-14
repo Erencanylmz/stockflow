@@ -1,0 +1,24 @@
+{
+  "name": "stockflow",
+  "version": "1.0.0",
+  "description": "StockFlow - Ürün Stok Takip (Giriş / Çıkış / Sorgu) REST API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "rest-api",
+    "crud",
+    "stok"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2"
+  }
+}

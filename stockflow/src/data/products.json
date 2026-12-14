@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "name": "Kablosuz Mouse",
+    "sku": "MOU-001",
+    "category": "Aksesuar",
+    "price": 350,
+    "stock": 41,
+    "minStock": 5,
+    "createdAt": "2026-12-07T09:00:00.000Z",
+    "updatedAt": "2026-12-07T16:07:49.918Z"
+  },
+  {
+    "id": 2,
+    "name": "Mekanik Klavye",
+    "sku": "KLV-001",
+    "category": "Aksesuar",
+    "price": 1200,
+    "stock": 17,
+    "minStock": 5,
+    "createdAt": "2026-12-07T09:00:00.000Z",
+    "updatedAt": "2026-12-07T14:30:00.000Z"
+  },
+  {
+    "id": 3,
+    "name": "Kablosuz Kulaklık",
+    "sku": "KBLZK-001",
+    "category": "Aksesuar",
+    "price": 350,
+    "stock": 59,
+    "minStock": 3,
+    "createdAt": "2026-12-07T09:00:00.000Z",
+    "updatedAt": "2026-12-07T14:30:00.000Z"
+  },
+  {
+    "id": 4,
+    "name": "Mousepad",
+    "sku": "MSPD-001",
+    "category": "Aksesuar",
+    "price": 1200,
+    "stock": 185,
+    "minStock": 50,
+    "createdAt": "2026-12-07T09:00:00.000Z",
+    "updatedAt": "2026-12-07T14:30:00.000Z"
+  },
+  {
+    "id": 5,
+    "name": "USB Bellek 64GB",
+    "sku": "USB-064",
+    "category": "Depolama",
+    "price": 450,
+    "stock": 75,
+    "minStock": 10,
+    "createdAt": "2026-12-07T09:00:00.000Z",
+    "updatedAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": 6,
+    "name": "Harici SSD 1TB",
+    "sku": "SSD-001",
+    "category": "Depolama",
+    "price": 3200,
+    "stock": 18,
+    "minStock": 5,
+    "createdAt": "2026-12-07T09:00:00.000Z",
+    "updatedAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": 7,
+    "name": "HDMI Kablo",
+    "sku": "HDMI-002",
+    "category": "Kablo",
+    "price": 180,
+    "stock": 42,
+    "minStock": 10,
+    "createdAt": "2026-12-07T09:00:00.000Z",
+    "updatedAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": 8,
+    "name": "Type-C Kablo",
+    "sku": "USBC-001",
+    "category": "Kablo",
+    "price": 150,
+    "stock": 60,
+    "minStock": 15,
+    "createdAt": "2026-12-07T09:00:00.000Z",
+    "updatedAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": 9,
+    "name": "Bluetooth Hoparlör",
+    "sku": "SPK-001",
+    "category": "Ses Sistemleri",
+    "price": 950,
+    "stock": 22,
+    "minStock": 5,
+    "createdAt": "2026-12-07T09:00:00.000Z",
+    "updatedAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": 10,
+    "name": "Web Kamera",
+    "sku": "CAM-001",
+    "category": "Görüntü",
+    "price": 1100,
+    "stock": 14,
+    "minStock": 5,
+    "createdAt": "2026-12-07T09:00:00.000Z",
+    "updatedAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": 11,
+    "name": "Laptop Standı",
+    "sku": "STD-001",
+    "category": "Aksesuar",
+    "price": 650,
+    "stock": 28,
+    "minStock": 5,
+    "createdAt": "2026-12-07T09:00:00.000Z",
+    "updatedAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": 12,
+    "name": "Gaming Kulaklık",
+    "sku": "GAM-001",
+    "category": "Ses Sistemleri",
+    "price": 1850,
+    "stock": 9,
+    "minStock": 4,
+    "createdAt": "2026-12-07T09:00:00.000Z",
+    "updatedAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": 13,
+    "name": "Kablosuz Klavye",
+    "sku": "KLV-002",
+    "category": "Aksesuar",
+    "price": 850,
+    "stock": 31,
+    "minStock": 8,
+    "createdAt": "2026-12-07T09:00:00.000Z",
+    "updatedAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": 14,
+    "name": "Ethernet Kablosu",
+    "sku": "ETH-001",
+    "category": "Ağ Ürünleri",
+    "price": 120,
+    "stock": 90,
+    "minStock": 20,
+    "createdAt": "2026-12-07T09:00:00.000Z",
+    "updatedAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": 15,
+    "name": "Wi-Fi Adaptör",
+    "sku": "WIFI-001",
+    "category": "Ağ Ürünleri",
+    "price": 550,
+    "stock": 7,
+    "minStock": 5,
+    "createdAt": "2026-12-07T09:00:00.000Z",
+    "updatedAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": 16,
+    "name": "Laptop Çantası",
+    "sku": "BAG-001",
+    "category": "Çanta",
+    "price": 780,
+    "stock": 16,
+    "minStock": 5,
+    "createdAt": "2026-12-07T09:00:00.000Z",
+    "updatedAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": 17,
+    "name": "USB Çoklayıcı",
+    "sku": "USB-HUB",
+    "category": "Aksesuar",
+    "price": 420,
+    "stock": 3,
+    "minStock": 5,
+    "createdAt": "2026-12-07T09:00:00.000Z",
+    "updatedAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": 18,
+    "name": "Monitör 24 İnç",
+    "sku": "MON-024",
+    "category": "Monitör",
+    "price": 4200,
+    "stock": 11,
+    "minStock": 3,
+    "createdAt": "2026-12-07T09:00:00.000Z",
+    "updatedAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": 19,
+    "name": "Masaüstü Mikrofon",
+    "sku": "MIC-001",
+    "category": "Ses Sistemleri",
+    "price": 1350,
+    "stock": 6,
+    "minStock": 3,
+    "createdAt": "2026-12-07T09:00:00.000Z",
+    "updatedAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": 20,
+    "name": "DisplayPort Kablo",
+    "sku": "DP-001",
+    "category": "Kablo",
+    "price": 220,
+    "stock": 34,
+    "minStock": 10,
+    "createdAt": "2026-12-07T09:00:00.000Z",
+    "updatedAt": "2026-12-07T09:00:00.000Z"
+  }
+]

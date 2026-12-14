@@ -1,0 +1,178 @@
+[
+  {
+    "id": 1,
+    "productId": 1,
+    "type": "in",
+    "quantity": 25,
+    "note": "Başlangıç stoğu",
+    "createdAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "productId": 2,
+    "type": "in",
+    "quantity": 4,
+    "note": "Depodan çıkış",
+    "createdAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "productId": 3,
+    "type": "in",
+    "quantity": 35,
+    "note": "Toplu müşteri siparişi",
+    "createdAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "productId": 4,
+    "type": "in",
+    "quantity": 150,
+    "note": "Başlangıç stoğu",
+    "createdAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": 5,
+    "productId": 1,
+    "type": "out",
+    "quantity": 2,
+    "note": "Müşteri satışı",
+    "createdAt": "2026-12-07T10:00:00.000Z"
+  },
+  {
+    "id": 6,
+    "productId": 2,
+    "type": "in",
+    "quantity": 10,
+    "note": "Tedarikçiden ürün alımı",
+    "createdAt": "2026-12-07T10:15:00.000Z"
+  },
+  {
+    "id": 7,
+    "productId": 3,
+    "type": "out",
+    "quantity": 3,
+    "note": "Müşteri satışı",
+    "createdAt": "2026-12-07T10:30:00.000Z"
+  },
+  {
+    "id": 8,
+    "productId": 4,
+    "type": "out",
+    "quantity": 5,
+    "note": "Depodan çıkış",
+    "createdAt": "2026-12-07T10:45:00.000Z"
+  },
+  {
+    "id": 9,
+    "productId": 1,
+    "type": "in",
+    "quantity": 15,
+    "note": "Yeni ürün tedariki",
+    "createdAt": "2026-12-07T11:00:00.000Z"
+  },
+  {
+    "id": 10,
+    "productId": 2,
+    "type": "out",
+    "quantity": 2,
+    "note": "Müşteri satışı",
+    "createdAt": "2026-12-07T11:15:00.000Z"
+  },
+  {
+    "id": 11,
+    "productId": 3,
+    "type": "in",
+    "quantity": 20,
+    "note": "Depoya ürün girişi",
+    "createdAt": "2026-12-07T11:30:00.000Z"
+  },
+  {
+    "id": 12,
+    "productId": 4,
+    "type": "in",
+    "quantity": 30,
+    "note": "Tedarikçi teslimatı",
+    "createdAt": "2026-12-07T11:45:00.000Z"
+  },
+  {
+    "id": 13,
+    "productId": 1,
+    "type": "out",
+    "quantity": 4,
+    "note": "Toplu müşteri siparişi",
+    "createdAt": "2026-12-07T12:00:00.000Z"
+  },
+  {
+    "id": 14,
+    "productId": 2,
+    "type": "in",
+    "quantity": 8,
+    "note": "Acil stok takviyesi",
+    "createdAt": "2026-12-07T12:15:00.000Z"
+  },
+  {
+    "id": 15,
+    "productId": 3,
+    "type": "out",
+    "quantity": 5,
+    "note": "Mağaza satışı",
+    "createdAt": "2026-12-07T12:30:00.000Z"
+  },
+  {
+    "id": 16,
+    "productId": 4,
+    "type": "out",
+    "quantity": 10,
+    "note": "Online sipariş gönderimi",
+    "createdAt": "2026-12-07T13:00:00.000Z"
+  },
+  {
+    "id": 17,
+    "productId": 1,
+    "type": "in",
+    "quantity": 10,
+    "note": "Depo stok yenileme",
+    "createdAt": "2026-12-07T13:15:00.000Z"
+  },
+  {
+    "id": 18,
+    "productId": 2,
+    "type": "out",
+    "quantity": 3,
+    "note": "Mağaza satışı",
+    "createdAt": "2026-12-07T13:30:00.000Z"
+  },
+  {
+    "id": 19,
+    "productId": 3,
+    "type": "in",
+    "quantity": 12,
+    "note": "Yeni ürün teslimatı",
+    "createdAt": "2026-12-07T14:00:00.000Z"
+  },
+  {
+    "id": 20,
+    "productId": 4,
+    "type": "in",
+    "quantity": 20,
+    "note": "Depo stok takviyesi",
+    "createdAt": "2026-12-07T14:30:00.000Z"
+  },
+  {
+    "id": 21,
+    "productId": 1,
+    "type": "out",
+    "quantity": 3,
+    "note": "Müşteri siparişi #1042",
+    "createdAt": "2026-12-07T16:07:49.918Z"
+  },
+  {
+    "id": 22,
+    "productId": 21,
+    "type": "in",
+    "quantity": 50,
+    "note": "Başlangıç stoğu",
+    "createdAt": "2026-12-07T16:24:59.386Z"
+  }
+]
